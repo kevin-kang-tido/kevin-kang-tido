@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Kay Kang</h1>
-<h3 align="center">passionate with Web Developments</h3>
+<h3 align="center">passionate with JAVA Spring Boot And C# .NET</h3>
 <!-- <img align="right" alt="coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"> -->
 
 <img align="right" alt="coding" width="400" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExOThwN3NlbTExNTZpOTNwamhxaGhrMmNpZ2puaGF5Z2IxZW9pNnk3bSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/78XCFBGOlS6keY1Bil/giphy.webp">
@@ -19,8 +19,8 @@
   <a href="https://github.com/Kay-Kang" target="_blank">Kay-Kang</a>
 </h3>
 
-- 🌱 I’m currently learning **Spring Boot NextJs and Laravel**
-- 🌱 I’m currently also Researching about **BlockChain Hyperledger Fabric**
+- 🌱 I’m currently learning ** C# And .NET**
+- 🌱 I’m  also Researching about **BlockChain Hyperledger Fabric**
 
 - 📫 How to reach me **kaykang84@gmail.com**
 
